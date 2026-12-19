@@ -230,7 +230,7 @@ make clean           # limpia binarios, .build y dist
 - `macos/Tools/AIMeterSnapshot` renderiza `PopoverView` (claro/oscuro, con y sin detalle) y el label de la barra de menú a PNG usando `aimeterd --once` como JSON de entrada:
   `swift run AIMeterSnapshot <outDir> <usage.json> [detailProviderID]`.
 - `swift build` emite warnings de `ld` sobre search paths de CLT que no afectan el binario.
-- CI en GitHub Actions (`.github/workflows/ci.yml`) corre `make check` y `make app` en `macos-14`.
+- CI en GitHub Actions (`.github/workflows/ci.yml`) corre `make check` y `make app` en `macos-latest`.
 
 ## Licencia
 
