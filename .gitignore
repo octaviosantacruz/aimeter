@@ -1,0 +1,21 @@
+# Binarios del daemon
+daemon/bin/
+
+# SwiftPM / Xcode
+.DS_Store
+macos/.build/
+macos/.swiftpm/
+macos/build/
+xcuserdata/
+*.xcuserstate
+dist/
+
+# Extensión (si se agrega en el futuro)
+extension/node_modules/
+extension/dist/
+
+# Logs, temporales y secretos locales
+*.log
+*.out
+.env
+.env.*
